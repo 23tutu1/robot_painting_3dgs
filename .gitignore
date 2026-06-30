@@ -1,0 +1,12 @@
+external/
+outputs/
+data/public/
+data/my_capture/
+.venv/
+__pycache__/
+*.py[cod]
+*.ckpt
+*.pth
+*.ply
+*.mp4
+*.zip
